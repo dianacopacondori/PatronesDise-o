@@ -1,0 +1,5 @@
+com\mycompany\sistemamultimedia\MediaPlayer.class
+com\mycompany\sistemamultimedia\SistemaMultimedia.class
+com\mycompany\sistemamultimedia\AudioAdapter.class
+com\mycompany\sistemamultimedia\AudioFacade.class
+com\mycompany\sistemamultimedia\Mp3Player.class

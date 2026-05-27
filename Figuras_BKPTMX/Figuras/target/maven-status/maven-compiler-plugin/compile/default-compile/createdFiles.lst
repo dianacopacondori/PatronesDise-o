@@ -1,0 +1,6 @@
+com\mycompany\figuras\Circulo.class
+com\mycompany\figuras\FiguraDecorator.class
+com\mycompany\figuras\GrupoFiguras.class
+com\mycompany\figuras\Main.class
+com\mycompany\figuras\Figura.class
+com\mycompany\figuras\BordeRojoDecorator.class
